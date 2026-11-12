@@ -446,14 +446,10 @@ footer{max-width:760px;margin:70px auto 0;padding:22px 20px;border-top:1px solid
   <p class="lede">
     <span class="en"><button class="term" data-t="Backstitch">Backstitch</button> gives you a link you can send to a friend, teammate, playtester, or anyone else who wants to play your <button class="term" data-t="StoryQuest">StoryQuest</button>. They can open it right in their browser without opening Godot.</span><span class="es"><button class="term" data-t="Backstitch">Backstitch</button> te da un enlace que puedes enviar a un amigo, compañero de equipo, tester o cualquiera que quiera jugar tu <button class="term" data-t="StoryQuest">StoryQuest</button>. Pueden abrirlo directamente en su navegador sin abrir Godot.</span>
   </p>
-  <p class="lede2">
-    <span class="en">One thing to keep in mind is that Godot uses one <button class="term" data-t="main scene">main scene</button> as the starting point when someone runs your game, including when they play it from your Backstitch link. Before you share, you'll want to make sure any <button class="term" data-t="branch">branch</button> you want someone to play starts in the right place.</span><span class="es">Ten en cuenta que Godot usa una <button class="term" data-t="main scene">escena principal</button> como punto de partida cuando alguien ejecuta tu juego, incluso cuando lo juegan desde tu enlace de Backstitch. Antes de compartir, conviene asegurarte de que cualquier <button class="term" data-t="branch">rama</button> que quieras que alguien juegue empiece en el lugar correcto.</span>
-  </p>
 
   <div class="toc">
     <p class="toc-label"><span class="en">In this guide</span><span class="es">En esta guía</span></p>
     <ol>
-      <li><a href="#ch-main"><span class="en">Set the main scene for any branch you want someone to play.</span><span class="es">Fija la escena principal de cada rama que quieras que alguien juegue.</span></a></li>
       <li><a href="#ch-link"><span class="en">Get your shareable link from Backstitch.</span><span class="es">Consigue tu enlace para compartir desde Backstitch.</span></a></li>
       <li><a href="#ch-open"><span class="en">See what someone can do when they open your link.</span><span class="es">Mira qué puede hacer alguien cuando abre tu enlace.</span></a></li>
       <li><a href="#ch-readonly"><span class="en">Share a view-only copy of just one branch.</span><span class="es">Comparte una copia de solo lectura de una sola rama.</span></a></li>
@@ -461,122 +457,6 @@ footer{max-width:760px;margin:70px auto 0;padding:22px 20px;border-top:1px solid
   </div>
 
   <p class="dothint"><span class="en">Words with an <span class="dotdemo">orange underline</span> open a small explainer — click any of them.</span><span class="es">Las palabras con <span class="dotdemo">subrayado naranja</span> abren una pequeña explicación — haz clic en cualquiera.</span></p>
-</section>
-
-<!-- ======================================================= CH 1 · MAIN SCENE -->
-<section class="sec" id="ch-main" data-open="true">
-  <h2>
-    <span class="en">Set your main scene</span><span class="es">Fija tu escena principal</span>
-    <span class="mode mode-create"><span class="disc" aria-hidden="true"></span><span class="txt en">Create</span><span class="txt es">Crear</span></span>
-    <span class="sec-controls"><button class="seclink" type="button" aria-label="Copy link to this section" data-seclink><svg class="lnk-ic" aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="lnk-t"><span class="en">Copy link to this section</span><span class="es">Copiar enlace a esta sección</span></span></button></span>
-  </h2>
-  <div class="secbody" id="body-ch-main">
-    <p class="ch-intro">
-      <span class="en">While you're building in Godot, you can run almost any <button class="term" data-t="scene">scene</button> on its own. However, someone playing your shared project from a Backstitch link cannot choose where to start. When they start the game, Godot opens that branch's main scene automatically.</span><span class="es">Mientras construyes en Godot, puedes ejecutar casi cualquier <button class="term" data-t="scene">escena</button> por su cuenta. Sin embargo, quien juega tu proyecto compartido desde un enlace de Backstitch no puede elegir dónde empezar. Cuando inicia el juego, Godot abre automáticamente la escena principal de esa rama.</span>
-    </p>
-    <p>
-      <span class="en">So if you have a branch you want someone to play, make sure its main scene is set to the right starting point.</span><span class="es">Así que si tienes una rama que quieres que alguien juegue, asegúrate de que su escena principal apunte al punto de partida correcto.</span>
-    </p>
-
-    <p class="steps-label"><span class="en">Steps 1–3</span><span class="es">Pasos 1–3</span></p>
-    <div class="steps">
-      <p class="done-legend"><span class="demo-num" aria-hidden="true"></span><span class="en">click a number when you've done that step</span><span class="es">haz clic en un número cuando termines ese paso</span></p>
-
-      <div class="step">
-        <span class="num"></span>
-        <h3><span class="en">Find the scene you want to start with</span><span class="es">Encuentra la escena con la que quieres empezar</span></h3>
-        <div class="step-body"><div class="sbi">
-          <p><span class="en">First switch to the branch you are planning to share. Then in the <button class="term" data-t="FileSystem">FileSystem</button> panel, find the scene that should open first when someone plays that branch. Scene files end in <span class="mono">.tscn</span> so you can type that in as a search to find them faster.</span><span class="es">Primero cámbiate a la rama que planeas compartir. Luego, en el panel <button class="term" data-t="FileSystem">FileSystem</button>, busca la escena que debería abrir primero cuando alguien juegue esa rama. Los archivos de escena terminan en <span class="mono">.tscn</span>, así que puedes escribir eso como búsqueda para encontrarlos más rápido.</span></p>
-          <figure class="fig" style="margin-top:14px">
-            <div class="fig-panel" role="img" aria-label="The FileSystem panel with a scene file selected.">
-              <p class="f-label"><span class="en">FileSystem panel</span><span class="es">Panel FileSystem</span></p>
-              <div class="mockpanel">
-                <div class="mp-head">FileSystem</div>
-                <div class="mp-row rev d1"><span class="fo">▸</span> res://</div>
-                <div class="mp-row d1 rev d1"><span class="fo">▸</span> threadbare</div>
-                <div class="mp-row d1 file rev d2"><span class="fo">▹</span> my_quest.tscn</div>
-                <div class="mp-row d1 file sel tgt rev d3">▹ my_scene.tscn</div>
-                <div class="mp-row d1 file rev d4"><span class="fo">▹</span> notes.txt</div>
-              </div>
-            </div>
-            <figcaption>
-              <span><span class="en">Your starting scene is a <span class="mono">.tscn</span> file on the branch you're preparing.</span><span class="es">Tu escena inicial es un archivo <span class="mono">.tscn</span> en la rama que estás preparando.</span></span>
-              <button class="replay" type="button"><span class="en">Replay</span><span class="es">Repetir</span></button>
-            </figcaption>
-          </figure>
-        </div></div>
-      </div>
-
-      <div class="step">
-        <span class="num"></span>
-        <h3><span class="en">Set it as the main scene</span><span class="es">Ponla como escena principal</span></h3>
-        <div class="step-body"><div class="sbi">
-          <p><span class="en">Right-click the scene's <span class="mono">.tscn</span> file in the FileSystem and choose <button class="term" data-t="set as main scene">Set as Main Scene</button>.</span><span class="es">Haz clic derecho en el archivo <span class="mono">.tscn</span> de la escena en el FileSystem y elige <button class="term" data-t="set as main scene">Establecer como escena principal</button>.</span></p>
-          <figure class="fig" style="margin-top:14px">
-            <div class="fig-panel" role="img" aria-label="A right-click menu on a scene file with 'Set as Main Scene' highlighted.">
-              <p class="f-label"><span class="en">Right-click your scene</span><span class="es">Clic derecho en tu escena</span></p>
-              <div class="ctxwrap">
-                <div class="ctxmenu">
-                  <div class="ci rev d1"><span class="en">Open</span><span class="es">Abrir</span></div>
-                  <div class="ci rev d1"><span class="en">Open Scene</span><span class="es">Abrir escena</span></div>
-                  <div class="csep"></div>
-                  <div class="ci hot tgt rev d2"><span class="en">Set as Main Scene</span><span class="es">Establecer como escena principal</span></div>
-                  <div class="csep"></div>
-                  <div class="ci rev d3"><span class="en">Rename…</span><span class="es">Renombrar…</span></div>
-                  <div class="ci rev d3"><span class="en">Duplicate…</span><span class="es">Duplicar…</span></div>
-                </div>
-              </div>
-            </div>
-            <figcaption>
-              <span><span class="en">Right-click the scene file, then pick Set as Main Scene.</span><span class="es">Clic derecho en el archivo de escena, y elige Establecer como escena principal.</span></span>
-              <button class="replay" type="button"><span class="en">Replay</span><span class="es">Repetir</span></button>
-            </figcaption>
-          </figure>
-        </div></div>
-      </div>
-
-      <div class="step">
-        <span class="num"></span>
-        <h3><span class="en">Run the whole project to test it</span><span class="es">Ejecuta todo el proyecto para probarlo</span></h3>
-        <div class="step-body"><div class="sbi">
-          <p><span class="en">Use <button class="term" data-t="run project">Run Project</button> or press <span class="kbd">F5</span>. If the branch starts where you want it to, its main scene is set correctly.</span><span class="es">Usa <button class="term" data-t="run project">Ejecutar proyecto</button> o pulsa <span class="kbd">F5</span>. Si la rama empieza donde quieres, su escena principal está bien fijada.</span></p>
-          <figure class="fig" style="margin-top:14px">
-            <div class="fig-panel" role="img" aria-label="Godot's run bar: Run Project (F5) plays the main scene, Run Current Scene (F6) plays the open tab.">
-              <p class="f-label"><span class="en">The run bar · top-right of Godot</span><span class="es">La barra de ejecución · arriba a la derecha en Godot</span></p>
-              <div class="runbar">
-                <span class="rb tgt-a"><svg><use href="#icon-rb-play"/></svg></span>
-                <span class="rb"><svg><use href="#icon-rb-scene"/></svg></span>
-                <span class="sep"></span>
-                <span class="rb"><svg><use href="#icon-rb-pause"/></svg></span>
-                <span class="rb"><svg><use href="#icon-rb-stop"/></svg></span>
-              </div>
-              <div class="runwhich">
-                <div class="rw rev d1">
-                  <span class="key">F5</span>
-                  <p class="what"><span class="en">Run Project</span><span class="es">Ejecutar proyecto</span></p>
-                  <p class="to"><span class="en">Plays the branch's main scene — the same start anyone gets from your link.</span><span class="es">Reproduce la escena principal de la rama — el mismo inicio que recibe cualquiera desde tu enlace.</span></p>
-                </div>
-                <div class="rw you rev d2">
-                  <span class="key">F6</span>
-                  <p class="what"><span class="en">Run Current Scene</span><span class="es">Ejecutar escena actual</span></p>
-                  <p class="to"><span class="en">Plays the tab in front of you. Useful while building, but only your view.</span><span class="es">Reproduce la pestaña que tienes delante. Útil al construir, pero solo tu vista.</span></p>
-                </div>
-              </div>
-            </div>
-            <figcaption>
-              <span><span class="en">The amber button is Run Project — press it to test where a branch starts.</span><span class="es">El botón ámbar es Ejecutar proyecto — púlsalo para probar dónde empieza una rama.</span></span>
-              <button class="replay" type="button"><span class="en">Replay</span><span class="es">Repetir</span></button>
-            </figcaption>
-          </figure>
-          <p style="margin-top:14px"><span class="en"><button class="term" data-t="why f5">Why F5?</button></span><span class="es"><button class="term" data-t="why f5">¿Por qué F5?</button></span></p>
-        </div></div>
-      </div>
-    </div>
-
-    <p style="margin-top:26px"><span class="en">If you want people to play more than one branch, repeat these steps for each of those branches as well.</span><span class="es">Si quieres que la gente juegue más de una rama, repite estos pasos para cada una de esas ramas también.</span></p>
-
-    
-  </div>
 </section>
 
 <!-- ======================================================= CH 2 · LINK -->
@@ -587,7 +467,7 @@ footer{max-width:760px;margin:70px auto 0;padding:22px 20px;border-top:1px solid
     <span class="sec-controls"><button class="seclink" type="button" aria-label="Copy link to this section" data-seclink><svg class="lnk-ic" aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="lnk-t"><span class="en">Copy link to this section</span><span class="es">Copiar enlace a esta sección</span></span></button></span>
   </h2>
   <div class="secbody" id="body-ch-link">
-    <p class="steps-label"><span class="en">Step 4</span><span class="es">Paso 4</span></p>
+    <p class="steps-label"><span class="en">Step 1</span><span class="es">Paso 1</span></p>
     <div class="steps">
       <p class="done-legend"><span class="demo-num" aria-hidden="true"></span><span class="en">click a number when you've done that step</span><span class="es">haz clic en un número cuando termines ese paso</span></p>
 
@@ -616,7 +496,6 @@ footer{max-width:760px;margin:70px auto 0;padding:22px 20px;border-top:1px solid
     <div class="note">
       <p class="note-kicker"><span class="en">Important</span><span class="es">Importante</span></p>
       <p><span class="en">The link shares access to the project, not just the branch you happen to be working on when you copy it. Someone opening the link can choose from the project's available branches.</span><span class="es">El enlace comparte acceso al proyecto, no solo a la rama en la que estés trabajando cuando lo copias. Quien abre el enlace puede elegir entre las ramas disponibles del proyecto.</span></p>
-      <p><span class="en">You do not need to prepare every branch for playing. Just make sure the branches you actually want someone to try have the correct main scene set.</span><span class="es">No necesitas preparar todas las ramas para jugar. Solo asegúrate de que las ramas que de verdad quieres que alguien pruebe tengan bien fijada su escena principal.</span></p>
     </div>
   </div>
 </section>
@@ -649,7 +528,7 @@ footer{max-width:760px;margin:70px auto 0;padding:22px 20px;border-top:1px solid
       <h3><span class="en">From there, they can:</span><span class="es">Desde ahí, pueden:</span></h3>
       <ul>
         <li><span class="en"><strong>Choose a branch.</strong> They can select from the branches available in your project.</span><span class="es"><strong>Elegir una rama.</strong> Pueden seleccionar entre las ramas disponibles en tu proyecto.</span></li>
-        <li><span class="en"><strong>Play it in their browser.</strong> It starts from the main scene set on that branch.</span><span class="es"><strong>Jugarla en su navegador.</strong> Empieza desde la escena principal fijada en esa rama.</span></li>
+        <li><span class="en"><strong>Play it in their browser.</strong></span><span class="es"><strong>Jugarla en su navegador.</strong></span></li>
         <li><span class="en"><strong>Download the branch.</strong> They can download any branch as a ZIP file and, if they have Godot, open the project themselves by dropping it into their Godot Project manager.</span><span class="es"><strong>Descargar la rama.</strong> Pueden descargar cualquier rama como archivo ZIP y, si tienen Godot, abrir el proyecto ellos mismos arrastrándolo a su gestor de proyectos de Godot.</span></li>
       </ul>
     </div>
@@ -670,7 +549,7 @@ footer{max-width:760px;margin:70px auto 0;padding:22px 20px;border-top:1px solid
     </div>
 
     <p style="margin-top:24px">
-      <span class="en">This means one Backstitch link can be used to explore different versions, prototypes, or parts of your team's work. Just remember that each branch you want someone to play needs its own starting point set correctly.</span><span class="es">Esto significa que un solo enlace de Backstitch sirve para explorar distintas versiones, prototipos o partes del trabajo de tu equipo. Solo recuerda que cada rama que quieras que alguien juegue necesita su propio punto de partida bien fijado.</span>
+      <span class="en">This means one Backstitch link can be used to explore different versions, prototypes, or parts of your team's work.</span><span class="es">Esto significa que un solo enlace de Backstitch sirve para explorar distintas versiones, prototipos o partes del trabajo de tu equipo.</span>
     </p>
 
     <div class="note parallel">
@@ -723,7 +602,7 @@ footer{max-width:760px;margin:70px auto 0;padding:22px 20px;border-top:1px solid
 
 <div class="checkpoint">
     <p class="note-kicker"><span class="en">You should now be able to…</span><span class="es">Ahora deberías poder…</span></p>
-    <p><span class="en">set a starting scene and share a playable link to your StoryQuest with Backstitch.</span><span class="es">fijar una escena inicial y compartir un enlace jugable de tu StoryQuest con Backstitch.</span></p>
+    <p><span class="en">share a playable link to your StoryQuest with Backstitch.</span><span class="es">compartir un enlace jugable de tu StoryQuest con Backstitch.</span></p>
   </div>
 
 
@@ -841,10 +720,6 @@ const TERMS = {
     en: { t: "StoryQuest", d: "A custom quest you build in the Threadbare kit — your own level with its own story, characters, and moment-to-moment play, living alongside Threadbare's main game. It's yours to design, and a shared link lets other people play it." },
     es: { t: "StoryQuest", d: "Una misión propia que construyes en el kit de Threadbare — tu propio nivel con su historia, sus personajes y su forma de jugarse, junto al juego principal de Threadbare. Es tuya para diseñarla, y un enlace compartido deja que otros la jueguen." }
   },
-  "main scene": {
-    en: { t: "Main scene", d: "The one scene a Godot project opens first when the whole project runs — its starting point. Pressing Run Project (F5) launches it, and a shared Backstitch link starts each branch from its main scene too. Every branch points at one main scene; you choose which, and you can change it any time." },
-    es: { t: "Escena principal", d: "La única escena que un proyecto de Godot abre primero cuando se ejecuta — su punto de partida. Al pulsar Ejecutar proyecto (F5) se lanza, y un enlace compartido de Backstitch también inicia cada rama desde su escena principal. Cada rama apunta a una escena principal; tú eliges cuál, y puedes cambiarla cuando quieras." }
-  },
   "branch": {
     en: { t: "Branch", d: "A separate line of work on the same project, so you can change things without touching the original. A Backstitch project can hold several branches at once — finished work, a prototype, a teammate's version — and a shared link lets someone pick which branch to play." },
     es: { t: "Rama", d: "Una línea de trabajo aparte sobre el mismo proyecto, para cambiar cosas sin tocar el original. Un proyecto de Backstitch puede tener varias ramas a la vez — trabajo terminado, un prototipo, la versión de un compañero — y un enlace compartido deja que alguien elija qué rama jugar." }
@@ -853,25 +728,13 @@ const TERMS = {
     en: { t: "FileSystem panel", d: "The panel in the bottom-left of Godot that lists every file in the project — scenes (.tscn), scripts, images, and sounds — organised in folders. A filter box at the top narrows the list as you type. It's where you find, open, and right-click your files." },
     es: { t: "Panel FileSystem", d: "El panel abajo a la izquierda en Godot que lista todos los archivos del proyecto — escenas (.tscn), scripts, imágenes y sonidos — organizados en carpetas. Un filtro arriba acota la lista según escribes. Es donde encuentras, abres y haces clic derecho en tus archivos." }
   },
-  "set as main scene": {
-    en: { t: "Set as Main Scene", d: "A choice in the right-click menu of a scene file in the FileSystem panel. Picking it makes that scene the project's main scene in one click. The very first time you Run Project with no main scene chosen, Godot asks you to pick one." },
-    es: { t: "Establecer como escena principal", d: "Una opción del menú de clic derecho de un archivo de escena en el panel FileSystem. Elegirla convierte esa escena en la escena principal del proyecto de un clic. La primera vez que Ejecutas proyecto sin ninguna escena principal elegida, Godot te pide que escojas una." }
-  },
-  "run project": {
-    en: { t: "Run Project (F5)", d: "The plain play button at the top-right of Godot, and the F5 key. It runs the project's main scene — the same starting point anyone gets when they open your shared build. Use it to test what others will actually see." },
-    es: { t: "Ejecutar proyecto (F5)", d: "El botón de reproducción simple arriba a la derecha en Godot, y la tecla F5. Ejecuta la escena principal del proyecto — el mismo punto de partida que recibe cualquiera al abrir tu versión compartida. Úsalo para probar lo que verán los demás." }
-  },
-  "why f5": {
-    en: { t: "Why F5, not F6?", d: "Run Current Scene (F6) plays whichever scene you currently have open. That's useful while you're building, but it doesn't tell you where someone else will start. Run Project (F5) starts from the branch's main scene, just like the browser version will." },
-    es: { t: "¿Por qué F5 y no F6?", d: "Ejecutar escena actual (F6) reproduce la escena que tengas abierta en ese momento. Es útil mientras construyes, pero no te dice dónde empezará otra persona. Ejecutar proyecto (F5) empieza desde la escena principal de la rama, igual que la versión del navegador." }
-  },
   "Backstitch": {
     en: { t: "Backstitch", d: "The plugin the StoryQuest kit uses for saving work safely and sharing it: version history, branches, and a playable web link anyone can open in a browser to play or download your project. It's the same platform used across the curriculum." },
     es: { t: "Backstitch", d: "El plugin que usa el kit de StoryQuest para guardar el trabajo con seguridad y compartirlo: historial de versiones, ramas y un enlace web jugable que cualquiera puede abrir en el navegador para jugar o descargar tu proyecto. Es la misma plataforma que se usa en todo el plan de estudios." }
   },
   "playable link": {
-    en: { t: "The playable web link", d: "Backstitch publishes your project to a web address you can hand to anyone. They open it in a browser — no Godot, nothing to install — pick one of the project's branches, and play it starting from that branch's main scene, or download it as a ZIP. Copy the link and paste it wherever you like." },
-    es: { t: "El enlace web jugable", d: "Backstitch publica tu proyecto en una dirección web que puedes dar a cualquiera. La abren en el navegador — sin Godot, sin instalar nada — eligen una de las ramas del proyecto y la juegan empezando desde la escena principal de esa rama, o la descargan en ZIP. Copia el enlace y pégalo donde quieras." }
+    en: { t: "The playable web link", d: "Backstitch publishes your project to a web address you can hand to anyone. They open it in a browser — no Godot, nothing to install — pick one of the project's branches, and play it or download it as a ZIP. Copy the link and paste it wherever you like." },
+    es: { t: "El enlace web jugable", d: "Backstitch publica tu proyecto en una dirección web que puedes dar a cualquiera. La abren en el navegador — sin Godot, sin instalar nada — eligen una de las ramas del proyecto y la juegan o la descargan en ZIP. Copia el enlace y pégalo donde quieras." }
   }
 };
 

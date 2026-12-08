@@ -957,7 +957,7 @@ function openItem(item, focusEl){
   modal.hidden = false;
   document.body.classList.add("modal-open");
   defbox.scrollTop = 0;
-  const vid = more.querySelector(".view:not([hidden]) video");
+  const vid = more.querySelector(".view") ? more.querySelector(".view:not([hidden]) video") : more.querySelector("video");
   if(vid){ wireVideo(vid); if(!prefersReduced()) vid.play().catch(()=>{}); }
   modal.querySelector(".close").focus();
 }
